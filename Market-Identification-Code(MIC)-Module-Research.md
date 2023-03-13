@@ -18,13 +18,26 @@ Some of the FIX Message such as Quote and Market Data Request requires MIC as pa
 
 The Market Identifier Code (MIC) is a four-letter code used to identify a trading market or exchange. In a blockchain-based implementation, creating a MIC would typically involve defining certain fields to ensure consistency and standardization across the platform. Some possible fields that could be included in creating a MIC on a blockchain are:
 
-Name: A descriptive name for the market or exchange being identified by the MIC.
-Location: The geographic location of the market or exchange.
-Asset Class: The type of financial instruments being traded on the market or exchange.
-Currency: The currency used for trading on the market or exchange.
-Regulatory Authority: The regulatory authority responsible for overseeing the market or exchange.
-Status: The current status of the market or exchange (e.g. active, inactive, suspended).
-Unique Identifier: A unique identifier that is assigned to the market or exchange and used in conjunction with the MIC.
+1.Market Operator Identifier: A unique identifier assigned to the market operator by the regulatory authority or a market identifier code organization.
+2.Trading Venue Identifier: A unique identifier assigned to the trading venue by the market operator or a market identifier code organization.
+3.Instrument Code: A code used to identify the financial instrument being traded, such as a stock, bond, or derivative.
+4. MIC Market Segment Identifier: A code used to identify the specific segment of the market where the instrument is traded, such as equities, fixed income, or options.
+5.Name: A descriptive name for the market or exchange being identified by the MIC.
+6.Location: The geographic location of the market or exchange.
+7.Asset Class: The type of financial instruments being traded on the market or exchange.
+8.Currency: The currency used for trading on the market or exchange.
+9.Regulatory Authority: The regulatory authority responsible for overseeing the market or exchange.
+10. Status: The current status of the market or exchange (e.g. active, inactive, suspended).
+11. Unique Identifier: A unique identifier that is assigned to the market or exchange and used in conjunction with the MIC
+
+The Market Operator Identifier (MOI), Trading Venue Identifier (TVI), Instrument Code, and Market Segment Identifier together make up one Market Identification Code (MIC).
+
+The MIC is a standardized code used to identify financial markets, trading venues, and financial instruments. It is typically composed of a four-letter code that includes the MOI, TVI, Instrument Code, and Market Segment Identifier in a specific order.
+
+The MOI identifies the market operator responsible for the trading venue, the TVI identifies the specific trading venue, the Instrument Code identifies the financial instrument being traded, and the Market Segment Identifier identifies the specific segment of the market where the instrument is traded.
+
+By combining these identifiers in a standardized way, the MIC provides a unique code that can be used to identify and distinguish different markets, trading venues, and financial instruments in a consistent and globally recognized manner.
+
 By defining these fields, a standardized approach can be established for creating MICs on a blockchain-based FIX protocol implementation, which can improve interoperability, consistency, and transparency across the platform.
 
 Transparency: The use of MICs on a blockchain-based FIX protocol implementation can enhance transparency and traceability in financial transactions. As MICs are assigned to specific trading venues, it becomes easier for market participants to identify where a trade was executed, which can help to mitigate disputes and improve the overall integrity of the financial system.
