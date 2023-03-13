@@ -27,6 +27,18 @@ Status: The current status of the market or exchange (e.g. active, inactive, sus
 Unique Identifier: A unique identifier that is assigned to the market or exchange and used in conjunction with the MIC.
 By defining these fields, a standardized approach can be established for creating MICs on a blockchain-based FIX protocol implementation, which can improve interoperability, consistency, and transparency across the platform.
 
+Transparency: The use of MICs on a blockchain-based FIX protocol implementation can enhance transparency and traceability in financial transactions. As MICs are assigned to specific trading venues, it becomes easier for market participants to identify where a trade was executed, which can help to mitigate disputes and improve the overall integrity of the financial system.
+
+Standardization: By leveraging the existing standardization of MICs, a blockchain-based FIX protocol implementation can provide consistency and interoperability across different trading platforms. This standardization can simplify the process of identifying trading venues across multiple systems, improving efficiency and reducing the potential for errors.
+
+Decentralization: The decentralized nature of a blockchain-based FIX protocol implementation can reduce the potential for fraud, hacking, or other malicious activities. As transactions are recorded and verified by multiple parties on the network, it becomes more difficult for any one party to manipulate or corrupt the system.
+
+Efficiency: The use of MICs on a blockchain-based FIX protocol implementation can enhance efficiency in financial transactions. As trading venues are identified more quickly and accurately, transactions can be processed more quickly and with less manual intervention, reducing the potential for errors and improving overall speed.
+
+Compliance: The use of MICs on a blockchain-based FIX protocol implementation can aid in regulatory compliance. As MICs are assigned to specific trading venues, it becomes easier for regulators to identify where a trade was executed, which can help to ensure that transactions are in compliance with applicable regulations.
+
+Overall, the use of MICs on a blockchain-based FIX protocol implementation can improve transparency, standardization, efficiency, compliance, and security in financial transactions, providing a range of potential benefits for market participants and regulators alike.
+
 what are the components of MIC module
 1. RegisterMIC - for registering MIC details on the blockchain from ISO
 2. UpdateMIC - for updating MIC
