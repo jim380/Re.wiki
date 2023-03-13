@@ -13,7 +13,7 @@ In a blockchain-based FIX protocol implementation, the ISO could continue to be 
 The blockchain-based FIX protocol could then use the ISO-assigned MICs in their messaging system to identify the relevant trading venue for each transaction. This approach would provide a centralized source of authority for assigning MICs while still leveraging the benefits of a decentralized blockchain-based system for processing and verifying transactions.
 
 Why is MIC module needed?
-Some of the FIX Message such as Quote and Market Data Request requires MIC, this means that users of Re when intending to send Quote or Market Data Request would make use of the MIC module.
+Some of the FIX Message such as Quote and Market Data Request requires MIC as part of the field, this means that users of Re when intending to send Quote or Market Data Request would make use of the MIC module.
 
 
 The Market Identifier Code (MIC) is a four-letter code used to identify a trading market or exchange. In a blockchain-based implementation, creating a MIC would typically involve defining certain fields to ensure consistency and standardization across the platform. Some possible fields that could be included in creating a MIC on a blockchain are:
@@ -26,3 +26,8 @@ Regulatory Authority: The regulatory authority responsible for overseeing the ma
 Status: The current status of the market or exchange (e.g. active, inactive, suspended).
 Unique Identifier: A unique identifier that is assigned to the market or exchange and used in conjunction with the MIC.
 By defining these fields, a standardized approach can be established for creating MICs on a blockchain-based FIX protocol implementation, which can improve interoperability, consistency, and transparency across the platform.
+
+what are the components of MIC module
+1. RegisterMIC - for registering MIC details on the blockchain from ISO
+2. UpdateMIC - for updating MIC
+3. DeleteMIC - for removing MIC
