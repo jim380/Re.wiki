@@ -53,7 +53,7 @@ Compliance: The use of MICs on a blockchain-based FIX protocol implementation ca
 Overall, the use of MICs on a blockchain-based FIX protocol implementation can improve transparency, standardization, efficiency, compliance, and security in financial transactions, providing a range of potential benefits for market participants and regulators alike.
 
 
-Does all users of FIX protocol compulsory have a market identification code?
+Does all users of FIX protocol compulsorily have a market identification code?
 No, not all users of the FIX protocol are required to have a Market Identification Code (MIC).
 A MIC is a unique identifier code used to identify trading venues, regulated markets, and other entities involved in financial transactions. While some users of the FIX protocol, such as trading venues or brokers, may be required to have a MIC, others may not need one depending on their role in the financial ecosystem.
 For example, if you are using the FIX protocol to connect to a broker or trading venue that has a MIC, you may not need to have your own MIC. However, if you are a market maker or a trading platform, you may be required to have a MIC.
