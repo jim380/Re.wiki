@@ -63,3 +63,10 @@ what are the components of MIC module
 1. RegisterMIC - for registering MIC details on the blockchain from ISO
 2. UpdateMIC - for updating MIC
 3. DeleteMIC - for removing MIC
+
+
+Frequently asked Questions Here
+https://www.iso20022.org/sites/default/files/media/file/FAQ_ISO_10383_January2023.pdf
+
+list of Market Identifier Codes
+https://www.iso20022.org/sites/default/files/ISO10383_MIC/ISO10383_MIC.pdf
